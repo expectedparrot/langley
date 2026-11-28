@@ -12,7 +12,7 @@ AI-assisted analytical work.
 [Read the illustrated guide](https://expectedparrot.github.io/langley/) ·
 [View the source](https://github.com/expectedparrot/langley)
 
-Planning a study with Langley? Read the [workflow guide](GUIDE.md) before drafting the plan. It is available before installation.
+Run `langley guide` for the workflow and `langley next` in the project directory for the next step.
 
 ```bash
 python -m pip install -e .
